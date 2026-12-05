@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="preview.js"></script>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tenant portal · pay rent online and request maintenance · Keystone Property Management</title>
+<meta name="description" content="Tenant portal (demo): lease details, next due date, pay rent online with a payment reference code, download invoices, payment history, lease documents and maintenance requests with tracking.">
+<meta name="theme-color" content="#1d2326">
+<meta property="og:title" content="Tenant portal · pay rent online and request maintenance · Keystone Property Management">
+<meta property="og:description" content="Tenant portal (demo): lease details, next due date, pay rent online with a payment reference code, download invoices, payment history, lease documents and maintenance requests with tracking.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2040%2040'%3E%3Crect%20width%3D'40'%20height%3D'40'%20rx%3D'6'%20fill%3D'%231d2326'%2F%3E%3Cpath%20d%3D'M20%208%2033%2031H7Z'%20fill%3D'none'%20stroke%3D'%23ffffff'%20stroke-width%3D'2.4'%2F%3E%3Cpath%20d%3D'M25%2020%2036%2015M26%2023%2036%2026'%20stroke%3D'%2389b3bd'%20stroke-width%3D'2.2'%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="fonts/5256e582e1.css">
+<link rel="stylesheet" href="fonts/b38ec324dd.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="bento.css">
+<script src="dados.js" defer></script>
+<script src="site.js" defer></script>
+<script src="conversa.js" defer></script>
+<script src="inquilino.js" defer></script>
+</head>
+<body data-marca="Keystone Property Management">
+<a class="pular" href="#conteudo">Skip to content</a>
+<header class="topo">
+  <div class="envolve">
+    <a class="marca" href="index.html" aria-label="Keystone Property Management, home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5 35 32H5Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M1 22.5 14.5 20.5" stroke="#636a3c" stroke-width="2"/><path d="M24.5 19 39 12.5M25.3 21.2 39 19.6M26 23.4 39 27" stroke="#0f4c5c" stroke-width="2"/></svg><span class="marca-txt"><b>Keystone</b><span>Property Management</span></span></a>
+    <nav class="menu" aria-label="Main"><a href="owners.html">Owners</a><a href="rentals.html">Rentals</a><a href="apply.html">Apply online</a><a href="calculator.html">Calculator</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <div class="topo-acoes">
+      <details class="entrar-menu"><summary>Log in <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary>
+        <div class="entrar-lista"><a href="owner-portal.html">Owner portal<span>Statements, payouts and 1099s</span></a><a href="tenant-portal.html">Tenant portal<span>Rent, lease and repairs</span></a><hr><a href="tenant-portal.html#boleto">Pay rent online</a><a href="tenant-portal.html#manutencao">Request maintenance</a><a href="dashboard.html">Team dashboard (demo)</a></div>
+      </details>
+      <button type="button" class="bt bt-pri bt-peq topo-cta" data-painel>Talk to Keystone</button>
+    </div>
+    <button type="button" class="bt-menu" aria-expanded="false" aria-controls="gaveta"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.8"/></svg><span>Menu</span></button>
+  </div>
+</header>
+<div class="gaveta" id="gaveta" hidden>
+  <nav class="gaveta-in" aria-label="Mobile menu">
+    <button type="button" class="fechar" data-fecha-menu aria-label="Close menu">×</button>
+    <button type="button" class="bt bt-pri" data-painel>Talk to Keystone</button>
+    <p class="rot-g">Log in</p>
+    <a class="bt bt-cla" href="owner-portal.html">Owner portal</a>
+    <a class="bt bt-cla" href="tenant-portal.html">Tenant portal</a>
+    <p class="rot-g">Navigate</p>
+    <a class="item" href="index.html">Home</a><a class="item" href="owners.html">Owners</a><a class="item" href="rentals.html">Homes for rent</a><a class="item" href="apply.html">Apply online</a><a class="item" href="calculator.html">Calculator</a><a class="item" href="about.html">About</a><a class="item" href="contact.html">Contact</a>
+    <p class="rot-g">Shortcuts</p>
+    <a class="item" href="tenant-portal.html#boleto">Pay rent online</a>
+    <a class="item" href="tenant-portal.html#manutencao">Request maintenance</a>
+    <a class="item" href="dashboard.html">Team dashboard (demo)</a>
+    <a class="item" href="privacy.html">Privacy</a>
+  </nav>
+</div>
+<main id="conteudo">
+<section class="secao" id="acesso" aria-labelledby="acesso-t">
+  <div class="envolve">
+    <p class="trilha"><a href="index.html">Home</a> / Tenant portal</p>
+    <div class="acesso">
+      <div class="acesso-form">
+        <p class="sobre-t">Tenant portal</p>
+        <h1 id="acesso-t" style="font-size:clamp(30px,3.4vw,42px)">Rent, lease and repairs, no phone call needed.</h1>
+        <form class="form" id="form-acesso" novalidate>
+          <div class="campo">
+            <label for="ac-email">Email on file</label>
+            <input id="ac-email" name="email" type="email" autocomplete="off" required value="tenant@example.com">
+          </div>
+          <div class="demo"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9v5M10 6v.5" stroke="currentColor" stroke-width="1.8"/></svg><p><b>Passwordless demo.</b> Log in as the sample tenant. On a live site, tenants sign in with the management company's login and see only their own lease.</p></div>
+          <button type="submit" class="bt bt-esc">Enter the demo</button>
+          <p style="margin:0;font-size:15px">Are you an owner? <a href="owner-portal.html">Go to the owner portal</a>.</p>
+        </form>
+      </div>
+      <div class="acesso-lado">
+        <h2>What tenants can do here</h2>
+        <ul class="lista-check">
+          <li>See the next due date and every charge on it</li>
+          <li>Pay rent online, copy the payment reference code or download the invoice</li>
+          <li>Payment history and receipts</li>
+          <li>Lease, move-in inspection report and guaranty certificate</li>
+          <li>Maintenance requests with tracking number, timeline and photo</li>
+          <li>Early termination fee estimate</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="portal" id="portal" hidden>
+  <div class="portal-topo">
+    <div class="envolve">
+      <div><h1>Hi, Emily Parker</h1><p>Sample tenant · lease PR-0874 · Botanical Park</p></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="bt bt-lin bt-peq" href="#" data-wa="Hi Keystone! This is Emily Parker (example), lease PR-0874, and I need some help.">Talk to Keystone</a><button type="button" class="bt bt-lin bt-peq" id="sair">Log out</button></div>
+    </div>
+  </div>
+  <div class="abas" role="tablist" aria-label="Tenant portal sections">
+    <div class="envolve">
+      <button type="button" role="tab" id="t-resumo" aria-controls="aba-resumo" aria-selected="true">My lease</button>
+      <button type="button" role="tab" id="t-boleto" aria-controls="aba-boleto" aria-selected="false" tabindex="-1">Pay rent online</button>
+      <button type="button" role="tab" id="t-historico" aria-controls="aba-historico" aria-selected="false" tabindex="-1">History</button>
+      <button type="button" role="tab" id="t-documentos" aria-controls="aba-documentos" aria-selected="false" tabindex="-1">Documents</button>
+      <button type="button" role="tab" id="t-manutencao" aria-controls="aba-manutencao" aria-selected="false" tabindex="-1">Maintenance</button>
+    </div>
+  </div>
+  <div class="envolve">
+    <div class="demo demo-tela" style="margin-top:20px"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9v5M10 6v.5" stroke="currentColor" stroke-width="1.8"/></svg><p><b>Demo with fictitious data.</b> Invoices, QR codes and reference codes cannot be used to pay. On a live site, invoices and payment history come from your property management software (via API) and the payment processor.</p></div>
+
+    <section class="painel-aba" id="aba-resumo" role="tabpanel" aria-labelledby="t-resumo">
+      <div class="kpis" id="kpis-inq"></div>
+      <div class="grade-31">
+        <div>
+          <div class="bloco">
+            <div class="bloco-cab"><div><h2>What's on your next invoice</h2><p id="venc-txt"></p></div><button type="button" class="bt bt-pri bt-peq" data-ir-aba="boleto">Pay rent</button></div>
+            <div class="tabela-rola" id="composicao"></div>
+          </div>
+          <div class="bloco">
+            <div class="bloco-cab"><div><h2>What if I move out before my lease ends?</h2><p>Early termination fee, prorated by the time left on your lease</p></div></div>
+            <form class="form" id="form-saida" novalidate>
+              <div class="linha">
+                <div class="campo"><label for="sd-data">Date you plan to return the keys</label><input id="sd-data" type="date" required></div>
+                <div class="campo"><span class="rot">Fee set in your lease</span><p style="margin:12px 0 0">3 months' rent, prorated for the remaining term</p></div>
+              </div>
+              <button type="submit" class="bt bt-cla">Calculate</button>
+            </form>
+            <div id="saida-res" aria-live="polite"></div>
+          </div>
+        </div>
+        <div>
+          <div class="bloco">
+            <h2>My lease</h2>
+            <ul class="lista-imoveis" id="contrato"></ul>
+          </div>
+          <div class="bloco">
+            <h2>Shortcuts</h2>
+            <div style="display:grid;gap:8px;margin-top:12px">
+              <button type="button" class="bt bt-cla" data-ir-aba="manutencao">Request maintenance</button>
+              <button type="button" class="bt bt-cla" data-ir-aba="historico">View receipts</button>
+              <a class="bt bt-cla" href="#" data-wa="Hi Keystone! This is Emily Parker (example), lease PR-0874. I'd like to talk about renewing my lease.">Talk about renewal</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="painel-aba" id="aba-boleto" role="tabpanel" aria-labelledby="t-boleto" hidden>
+      <div class="grade-31">
+        <div class="bloco">
+          <div class="bloco-cab"><div><h2>Rent invoice · due <span id="bol-venc"></span></h2><p>For November 2026 rent</p></div></div>
+          <div class="boleto" id="boleto"></div>
+          <div class="cta-linha nao-imprime">
+            <button type="button" class="bt bt-pri" id="copiar-linha">Copy invoice reference</button>
+            <button type="button" class="bt bt-cla" data-imprimir="boleto">Download invoice</button>
+          </div>
+        </div>
+        <div>
+          <div class="bloco">
+            <h2>Pay rent</h2>
+            <div id="pix" style="margin-top:12px"></div>
+          </div>
+          <div class="bloco nao-imprime">
+            <h2>Past due?</h2>
+            <p style="font-size:15.5px;margin-top:8px">Pick your new payment date and the portal recalculates the 2% late fee and 1% monthly interest.</p>
+            <form class="form" id="form-atualiza" novalidate>
+              <div class="campo"><label for="at-data">New payment date</label><input id="at-data" type="date" required></div>
+              <button type="submit" class="bt bt-cla">Update amount</button>
+            </form>
+            <div id="atualiza-res" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="painel-aba" id="aba-historico" role="tabpanel" aria-labelledby="t-historico" hidden>
+      <div class="bloco">
+        <div class="bloco-cab"><div><h2>Payment history</h2><p>Since the start of your lease</p></div><button type="button" class="bt bt-cla bt-peq nao-imprime" data-imprimir="aba">Print history</button></div>
+        <div class="tabela-rola"><table class="tabela tabela-cartoes" id="historico"></table></div>
+      </div>
+    </section>
+
+    <section class="painel-aba" id="aba-documentos" role="tabpanel" aria-labelledby="t-documentos" hidden>
+      <div class="bloco">
+        <h2>Lease documents</h2>
+        <ul class="docs" id="docs-inq" style="margin-top:10px"></ul>
+      </div>
+    </section>
+
+    <section class="painel-aba" id="aba-manutencao" role="tabpanel" aria-labelledby="t-manutencao" hidden>
+      <div class="grade-2">
+        <div class="bloco">
+          <h2>Request maintenance</h2>
+          <p style="font-size:15.5px;color:var(--suave);margin-top:6px">Minor repairs from everyday wear are the tenant's responsibility; structure, roof, in-wall plumbing and pre-existing defects are the owner's. Keystone reviews every request.</p>
+          <form class="form" id="form-manut" novalidate>
+            <div class="linha">
+              <div class="campo"><label for="mn-cat">Category</label><select id="mn-cat" name="cat" required><option value="">Choose</option><option>Plumbing (leak, clog)</option><option>Electrical (outlet, breaker)</option><option>Gas and water heater</option><option>Gate, door and lock</option><option>Water leak and damp</option><option>HVAC</option><option>Painting and finishes</option><option>Other</option></select></div>
+              <div class="campo"><label for="mn-comodo">Where?</label><select id="mn-comodo" name="comodo" required><option value="">Choose</option><option>Kitchen</option><option>Hall bathroom</option><option>Primary suite</option><option>Bedroom 2</option><option>Living room</option><option>Laundry area</option><option>Balcony</option><option>Garage</option></select></div>
+            </div>
+            <div class="campo"><label for="mn-desc">What's going on?</label><textarea id="mn-desc" name="desc" required minlength="20" placeholder="E.g., the kitchen faucet has been dripping nonstop since yesterday, even when it's turned off."></textarea></div>
+            <fieldset class="campo"><legend>Urgency</legend>
+              <div class="urg-chips">
+                <label><span><input type="radio" name="urg" value="Low" required> Low</span><small>within 10 business days</small></label>
+                <label><span><input type="radio" name="urg" value="Medium"> Medium</span><small>within 5 business days</small></label>
+                <label><span><input type="radio" name="urg" value="High"> Emergency</span><small>within 24 hours</small></label>
+              </div>
+              <p class="ajuda">Emergency: a leak that won't stop, no power or water, a gas smell, or a door that won't lock.</p>
+            </fieldset>
+            <div class="campo"><label for="mn-turno">Best time for the technician</label><select id="mn-turno" name="turno"><option>Any time during business hours</option><option>Morning (8 am–12 pm)</option><option>Afternoon (1 pm–6 pm)</option><option>Saturday morning</option></select></div>
+            <div class="campo"><label for="mn-foto">Photo of the problem (optional)</label>
+              <div class="arquivo"><input id="mn-foto" type="file" accept="image/*"><span class="st" id="mn-foto-st">No photo</span></div>
+              <p class="ajuda">Demo: the photo only shows on your screen and is not sent anywhere.</p>
+              <img id="mn-prev" alt="Preview of the selected photo" hidden style="max-height:160px;width:auto;margin-top:8px;border:1px solid var(--linha)">
+            </div>
+            <label class="aceite"><input type="checkbox" name="acesso" required> I authorize the technician to enter while someone is home.</label>
+            <button type="submit" class="bt bt-esc">Submit request</button>
+          </form>
+        </div>
+        <div>
+          <div class="confirma" id="manut-ok" tabindex="-1" hidden></div>
+          <div class="bloco" style="margin-top:16px">
+            <h2>My requests</h2>
+            <p style="font-size:15px;color:var(--suave);margin:4px 0 0">Status, dates, photos and messages for every request.</p>
+            <div id="chamados"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+</main>
+<footer class="rodape">
+  <div class="envolve">
+    <div class="rodape-grade">
+      <div>
+        <a class="marca" href="index.html" aria-label="Keystone Property Management, home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5 35 32H5Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M1 22.5 14.5 20.5" stroke="#636a3c" stroke-width="2"/><path d="M24.5 19 39 12.5M25.3 21.2 39 19.6M26 23.4 39 27" stroke="#0f4c5c" stroke-width="2"/></svg><span class="marca-txt"><b>Keystone</b><span>Property Management</span></span></a>
+        <p>Rental property management in Springfield and nearby towns: rent collection, owner payouts, maintenance, leases and clear monthly reporting.</p>
+        <p>100 Example Street, Suite 12 · Springfield, ST 00000<br>Broker license #000000 (example) · EIN 00-0000000 (example)</p>
+        <p><a href="#" data-wa="Hi Keystone! I'd like to talk to your property management team.">WhatsApp (555) 010-0100 (example)</a></p>
+      </div>
+      <div>
+        <h3>Owners</h3>
+        <ul><li><a href="owner-portal.html">Owner portal</a></li><li><a href="owners.html">List my property</a></li><li><a href="calculator.html">What my property could earn</a></li><li><a href="owners.html#taxas">Fees and services</a></li></ul>
+      </div>
+      <div>
+        <h3>Tenants</h3>
+        <ul><li><a href="tenant-portal.html">Tenant portal</a></li><li><a href="tenant-portal.html#boleto">Pay rent online</a></li><li><a href="tenant-portal.html#manutencao">Request maintenance</a></li><li><a href="rentals.html">Homes for rent</a></li><li><a href="apply.html">Apply online</a></li></ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul><li><a href="about.html">About Keystone</a></li><li><a href="contact.html">Contact</a></li><li><a href="dashboard.html">Team dashboard (demo)</a></li><li><a href="privacy.html">Privacy and data</a></li></ul>
+      </div>
+    </div>
+    <div class="rodape-legal">
+      <span>© <span data-ano>2026</span> Keystone Property Management · sample website template.</span>
+      <span>Names, numbers, license and tax IDs, and addresses are fictitious. Portals and dashboards are demos with sample data.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

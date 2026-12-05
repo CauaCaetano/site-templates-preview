@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML Website Templates — Live Previews</title>
+<meta name="description" content="Live previews of five responsive HTML website templates: dental, industrial construction, salon and spa, property management, criminal defense law.">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#0e1014;color:#eef0f4;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+.wrap{max-width:1120px;margin:0 auto;padding:64px 24px 80px}
+h1{font:400 clamp(34px,5vw,54px)/1.08 Georgia,"Times New Roman",serif;margin-bottom:14px}
+.lede{color:#a9b0bd;max-width:620px;font-size:18px;margin-bottom:12px}
+.note{display:inline-block;font-size:13px;color:#d9c18a;border:1px solid rgba(217,193,138,.35);border-radius:999px;padding:5px 14px;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.card{display:flex;flex-direction:column;justify-content:space-between;min-height:230px;padding:26px;border-radius:16px;text-decoration:none;color:inherit;background:linear-gradient(160deg,var(--a),var(--b));box-shadow:0 18px 40px rgba(0,0,0,.35);transition:transform .2s,box-shadow .2s;border:1px solid rgba(255,255,255,.08)}
+.card:hover,.card:focus-visible{transform:translateY(-4px);box-shadow:0 26px 50px rgba(0,0,0,.5);outline:none}
+.card small{font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+.card h2{font:400 32px/1.1 Georgia,"Times New Roman",serif;margin:10px 0 6px}
+.card p{opacity:.85;font-size:15px}
+.card .go{margin-top:22px;font-weight:600;font-size:15px}
+.card .go::after{content:" \2192"}
+footer{margin-top:56px;color:#7f8796;font-size:13px}
+footer a{color:#a9b0bd}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Five HTML website templates,<br>live previews</h1>
+<p class="lede">Static, responsive, no dependencies. Click a template to browse every page.</p>
+<span class="note">Live preview &mdash; photos not included in the template packages</span>
+<div class="grid">
+<a class="card" style="--a:#2f5d5a;--b:#1c3634" href="northwind-dental/"><div><small>8 pages &middot; $39</small><h2>Northwind</h2><p>Dental &amp; orthodontics studio</p></div><span class="go">Open preview</span></a>
+<a class="card" style="--a:#173a4c;--b:#0e2230" href="ironbridge-industrial/"><div><small>15 pages &middot; $59</small><h2>Ironbridge</h2><p>Industrial design-build contractor</p></div><span class="go">Open preview</span></a>
+<a class="card" style="--a:#6b5a45;--b:#2c2620" href="aveline-salon-spa/"><div><small>14 pages &middot; $49</small><h2>Maison Aveline</h2><p>Luxury salon &amp; spa</p></div><span class="go">Open preview</span></a>
+<a class="card" style="--a:#1f5360;--b:#0f2b33" href="keystone-property/"><div><small>12 pages &middot; $69</small><h2>Keystone</h2><p>Property management with owner &amp; tenant portals</p></div><span class="go">Open preview</span></a>
+<a class="card" style="--a:#3a3d44;--b:#14161a" href="basalt-criminal-defense/"><div><small>17 pages &middot; $49</small><h2>Basalt</h2><p>Criminal defense law firm</p></div><span class="go">Open preview</span></a>
+</div>
+<footer>Preview photos are hotlinked from Unsplash and are not part of the templates. Credits: <a href="northwind-dental/CREDITS.md">Northwind</a>, <a href="ironbridge-industrial/CREDITS.md">Ironbridge</a>, <a href="aveline-salon-spa/CREDITS.md">Aveline</a>, <a href="keystone-property/CREDITS.md">Keystone</a>, <a href="basalt-criminal-defense/CREDITS.md">Basalt</a>.</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,110 @@
+/*
+ * Maison Aveline · salon data (example).
+ * To change a price or a duration, edit only this file: the price list, the department pages,
+ * the team page and the booking flow all read from here.
+ * Prices, names and durations are SAMPLE DATA for this template.
+ */
+window.SALON_DATA = {
+  whatsapp: '(555) 010-0100',
+  departamentos: [
+    { id: 'hair', nome: 'Hair', pagina: 'hair.html', foto: 'https://images.unsplash.com/photo-1734111719430-fe4a3973f8af?auto=format&fit=crop&w=1100&q=75',
+      cats: [['cuts', 'Cuts'], ['blowouts', 'Blowouts'], ['color', 'Color'], ['highlights', 'Highlights'], ['treatments', 'Treatments'], ['styling', 'Styling']] },
+    { id: 'nails', nome: 'Nails', pagina: 'nails.html', foto: 'https://images.unsplash.com/photo-1610992015762-45dca7fa3a85?auto=format&fit=crop&w=1100&q=75',
+      cats: [['manicure', 'Manicure'], ['pedicure', 'Pedicure'], ['gel', 'Gel'], ['extensions', 'Extensions'], ['nailart', 'Nail art']] },
+    { id: 'brows', nome: 'Brows & Lashes', pagina: 'brows-lashes.html', foto: 'https://images.unsplash.com/photo-1783013951101-2d9ed3eac234?auto=format&fit=crop&w=1100&q=75',
+      cats: [['brow-design', 'Brow shaping'], ['tint', 'Henna & tinting'], ['lash-extensions', 'Lash extensions'], ['lash-lift', 'Lash lift'], ['brow-lamination', 'Brow lamination']] },
+    { id: 'skin', nome: 'Skin Care', pagina: 'skin.html', foto: 'https://images.unsplash.com/photo-1761718210089-ba3bb5ccb54f?auto=format&fit=crop&w=1100&q=75',
+      cats: [['cleansing', 'Deep cleansing'], ['facials', 'Facials'], ['body', 'Body'], ['makeup', 'Makeup']] },
+    { id: 'spa', nome: 'Spa', pagina: 'spa.html', foto: 'https://images.unsplash.com/photo-1741522509438-a120c0bb5e88?auto=format&fit=crop&w=1100&q=75',
+      cats: [['massage', 'Massage'], ['rituals', 'Rituals'], ['combos', 'Packages']] }
+  ],
+  // [id, department, category, name, short description, duration in minutes, price in USD, "from" price?]
+  servicos: [
+    ['womens-cut', 'hair', 'cuts', "Women's haircut", 'A chat about your routine and face shape, shampoo and a simple finish.', 60, 80],
+    ['cut-blowout', 'hair', 'cuts', 'Haircut & blowout', 'Haircut finished with a styled blowout.', 90, 110],
+    ['mens-cut', 'hair', 'cuts', "Men's haircut", 'Scissors or clippers, shampoo included.', 40, 50],
+    ['bangs', 'hair', 'cuts', 'Bang trim', 'A quick bang touch-up between cuts.', 20, 25],
+    ['blowout-sleek', 'hair', 'blowouts', 'Sleek blowout', 'Shampoo, heat protectant and a smooth blowout.', 50, 45],
+    ['blowout-waves', 'hair', 'blowouts', 'Styled blowout', 'Soft, loose waves shaped with a round brush.', 60, 55],
+    ['curling', 'hair', 'blowouts', 'Curling iron set', 'Defined curls made with a curling iron.', 60, 60],
+    ['root-color', 'hair', 'color', 'Root touch-up', 'Color retouch for up to 1 inch of regrowth.', 90, 100],
+    ['all-over-color', 'hair', 'color', 'All-over color', 'New color from roots to ends.', 120, 145, true],
+    ['toner', 'hair', 'color', 'Gloss & toner', 'Neutralizes brassiness and brings back shine.', 60, 80],
+    ['foils', 'hair', 'highlights', 'Classic foil highlights', 'Fine foil highlights, toner included.', 180, 235, true],
+    ['balayage', 'hair', 'highlights', 'Balayage', 'Hand-painted lightening for a natural, sun-kissed look.', 240, 310, true],
+    ['highlight-touchup', 'hair', 'highlights', 'Highlight touch-up', 'Root maintenance for your highlights.', 150, 190],
+    ['hydration', 'hair', 'treatments', 'Deep conditioning', 'A mask chosen for your hair type.', 45, 65],
+    ['bond-repair', 'hair', 'treatments', 'Bond repair treatment', 'For brittle hair after chemical services.', 60, 85],
+    ['hair-ritual', 'hair', 'treatments', 'Hair ritual', 'Consultation, treatment, scalp massage and blowout.', 90, 105],
+    ['event-style', 'hair', 'styling', 'Event styling', 'For parties, graduations and special occasions.', 75, 125],
+    ['half-up', 'hair', 'styling', 'Half-up style', 'Soft waves with part of the hair pinned up.', 60, 110],
+
+    ['manicure', 'nails', 'manicure', 'Manicure', 'Cuticle care, shaping and polish.', 45, 25],
+    ['spa-manicure', 'nails', 'manicure', 'Spa manicure', 'With exfoliation, a mask and a hand massage.', 60, 40],
+    ['pedicure', 'nails', 'pedicure', 'Pedicure', 'Cuticle care, shaping and polish for your feet.', 50, 30],
+    ['spa-pedicure', 'nails', 'pedicure', 'Spa pedicure', 'Foot soak, exfoliation, heel smoothing and massage.', 75, 50],
+    ['mani-pedi', 'nails', 'pedicure', 'Mani-pedi', 'Manicure and pedicure in the same appointment.', 90, 50],
+    ['gel', 'nails', 'gel', 'Gel polish', 'High shine that lasts two to three weeks.', 60, 55],
+    ['gel-fill', 'nails', 'gel', 'Gel refresh', 'Removal and a fresh application.', 60, 50],
+    ['fiberglass', 'nails', 'extensions', 'Fiberglass extensions', 'Long, thin and strong nails.', 150, 115],
+    ['sculpted-gel', 'nails', 'extensions', 'Sculpted gel extensions', 'Almond, square or coffin shape.', 150, 110],
+    ['extension-fill', 'nails', 'extensions', 'Extension fill', 'Every 3 weeks on average.', 90, 70],
+    ['french', 'nails', 'nailart', 'French or ombré finish', 'A classic finish, done by hand.', 30, 20],
+    ['nailart', 'nails', 'nailart', 'Nail art (per nail)', 'Hand-painted design, gems or foil, per decorated nail.', 10, 5],
+
+    ['brow-shaping', 'brows', 'brow-design', 'Brow shaping', 'Face mapping and tweezing.', 40, 35],
+    ['brow-threading', 'brows', 'brow-design', 'Brow shaping with threading', 'A cleaner finish on fine hairs.', 45, 40],
+    ['henna-brows', 'brows', 'tint', 'Henna brows', 'Fills in sparse areas for up to 15 days on the skin.', 60, 50],
+    ['brow-tint', 'brows', 'tint', 'Brow tint', 'Darkens light brow hairs.', 40, 35],
+    ['classic-lashes', 'brows', 'lash-extensions', 'Classic lash extensions', 'A natural look: one extension per natural lash.', 150, 125],
+    ['volume-lashes', 'brows', 'lash-extensions', 'Volume lash extensions', 'More density, with fanned extensions.', 150, 145],
+    ['lash-fill', 'brows', 'lash-extensions', 'Lash fill', '2 to 3 weeks after your full set.', 90, 75],
+    ['lash-lift', 'brows', 'lash-lift', 'Lash lift', 'A lasting curl for your own lashes.', 60, 80],
+    ['lift-tint', 'brows', 'lash-lift', 'Lash lift & tint', 'Curl plus a darker tint on the lashes.', 75, 95],
+    ['brow-lam', 'brows', 'brow-lamination', 'Brow lamination', 'Brow hairs set upward for a brushed-up look.', 60, 85],
+
+    ['cleansing', 'skin', 'cleansing', 'Deep cleansing facial', 'Cleansing, exfoliation, extractions and a calming mask.', 75, 100],
+    ['deep-cleansing', 'skin', 'cleansing', 'Extra-deep cleansing facial', 'For oily skin, with more time for extractions.', 90, 115],
+    ['hydrating-facial', 'skin', 'facials', 'Hydrating facial', 'Masks and facial massage for dry skin.', 60, 110],
+    ['brightening-facial', 'skin', 'facials', 'Brightening facial', 'With vitamin C, for dull skin.', 70, 125],
+    ['lymphatic', 'skin', 'body', 'Lymphatic drainage', 'Light, rhythmic movements over the whole body.', 60, 85],
+    ['body-scrub', 'skin', 'body', 'Body scrub', 'Softer skin, finished with a moisturizer.', 50, 70],
+    ['day-makeup', 'skin', 'makeup', 'Event makeup', 'For daytime events or photos.', 60, 115],
+    ['evening-makeup', 'skin', 'makeup', 'Evening makeup', 'Long-wear skin and a defined eye.', 75, 135],
+    ['makeup-lesson', 'skin', 'makeup', 'Makeup lesson', 'Using your own products.', 120, 190],
+
+    ['massage-60', 'spa', 'massage', 'Relaxing massage, 60 min', 'Warm oil, with the pressure you choose.', 60, 105],
+    ['massage-90', 'spa', 'massage', 'Relaxing massage, 90 min', 'Extra time for back, legs and feet.', 90, 145],
+    ['hot-stones', 'spa', 'massage', 'Hot stone massage', 'Heated stones over the back and shoulders.', 80, 130],
+    ['foot-massage', 'spa', 'massage', 'Foot massage', 'For after a long day on your feet.', 30, 50],
+    ['aveline-ritual', 'spa', 'rituals', 'Aveline Ritual', 'Body scrub, 60-minute massage and a hydrating facial.', 150, 235],
+    ['hand-foot-ritual', 'spa', 'rituals', 'Hand & foot ritual', 'Paraffin, massage and polish.', 90, 100],
+    ['detox-ritual', 'spa', 'rituals', 'Detox ritual', 'Exfoliation, body wrap and lymphatic drainage.', 100, 160],
+    ['spa-moments', 'spa', 'combos', 'Spa Moments', '60-minute massage and a hydrating facial.', 120, 190],
+    ['couples-massage', 'spa', 'combos', 'Couples massage', 'Two tables side by side in the same room.', 60, 200],
+    ['beauty-day', 'spa', 'combos', 'Beauty Day', 'Massage, mani-pedi, blowout and a light lunch at the Maison.', 300, 310]
+  ],
+  // sample team (fictitious names, placeholder photos)
+  profissionais: [
+    { id: 'helena', nome: 'Claire Whitmore', deps: ['hair'], cargo: 'Hair stylist · cut & color', foto: 'https://images.unsplash.com/photo-1614204424926-196a80bf0be8?auto=format&fit=crop&w=900&q=75', pos: '50% 20%',
+      esp: ['Cuts', 'Color', 'Curly hair'], bio: 'Fifteen years behind the chair. Cuts curly hair dry and explains every choice before picking up the scissors.' },
+    { id: 'marina', nome: 'Natalie Brooks', deps: ['hair'], cargo: 'Colorist · highlights & balayage', foto: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=75', pos: '60% 25%',
+      esp: ['Highlights', 'Balayage', 'Gloss & toner'], bio: 'Always does a strand test before lightening, and would rather reach blonde in two sessions than break the hair in one.' },
+    { id: 'thiago', nome: 'Daniel Hayes', deps: ['hair'], cargo: 'Hair stylist · blowouts & updos', foto: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=75', pos: '70% 30%',
+      esp: ['Blowouts', 'Styling', 'Bridal'], bio: 'Leads bridal hair at the Maison. Does the trial with the veil and accessories the bride will actually wear.' },
+    { id: 'julia', nome: 'Emily Carter', deps: ['nails'], cargo: 'Nail technician · extensions & gel', foto: 'https://images.unsplash.com/photo-1772989665252-7cb41ae759cc?auto=format&fit=crop&w=900&q=75', pos: '50% 25%',
+      esp: ['Extensions', 'Gel', 'Fills'], bio: 'Specializes in thin, natural-looking nails. Autoclave-sterilized tools and a new file for every client.' },
+    { id: 'camila', nome: 'Sophie Lawson', deps: ['nails'], cargo: 'Nail artist · nail art & spa pedicures', foto: 'https://images.unsplash.com/photo-1758600433721-60ff3153f81a?auto=format&fit=crop&w=900&q=75', pos: '62% 40%',
+      esp: ['Nail art', 'Spa pedicure', 'French finish'], bio: 'Paints freehand and brings a new color palette every season.' },
+    { id: 'renata', nome: 'Rachel Moore', deps: ['brows'], cargo: 'Lash & brow artist', foto: 'https://images.unsplash.com/photo-1553514029-1318c9127859?auto=format&fit=crop&w=900&q=75', pos: '50% 22%',
+      esp: ['Lash extensions', 'Lash lift', 'Brow lamination'], bio: 'Maps your face before every brow shaping and recommends the lash style that suits your eyes.' },
+    { id: 'beatriz', nome: 'Grace Sullivan', deps: ['skin', 'bridal'], cargo: 'Makeup artist · events & bridal', foto: 'https://images.unsplash.com/photo-1581065178047-8ee15951ede6?auto=format&fit=crop&w=900&q=75', pos: '55% 30%',
+      esp: ['Event makeup', 'Bridal', 'Makeup lessons'], bio: 'Makeup that lasts all night and looks great on camera. Teaches makeup lessons using your own products.' },
+    { id: 'luiza', nome: 'Laura Bennett', deps: ['skin'], cargo: 'Esthetician · facials & body', foto: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=75', pos: '50% 20%',
+      esp: ['Deep cleansing', 'Facials', 'Lymphatic drainage'], bio: 'Licensed esthetician (example). Assesses your skin before recommending a treatment and never promises miracles.' },
+    { id: 'ana', nome: 'Megan Price', deps: ['spa'], cargo: 'Massage therapist · massages & rituals', foto: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=900&q=75', pos: '50% 25%',
+      esp: ['Relaxing', 'Hot stones', 'Rituals'], bio: 'Asks which pressure you prefer and respects the quiet of anyone who just wants to rest.' }
+  ],
+  // sample opening hours per weekday (0 = Sunday)
+  funcionamento: { 0: null, 1: [10, 19], 2: [9, 20], 3: [9, 20], 4: [9, 20], 5: [9, 20], 6: [8, 18] }
+};

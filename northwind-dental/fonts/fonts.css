@@ -1,0 +1,22 @@
+/* Northwind Dental Studio · local fonts (Newsreader and Figtree, SIL Open Font License), bundled so no external requests are made */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(newsreader.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(newsreader-italic.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(figtree.woff2) format('woff2');
+}
